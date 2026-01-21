@@ -1,0 +1,44 @@
+Header #header {
+    background: #fff;
+    border-bottom: 1px solid #eee;
+}
+#header .inner {
+    height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#header h1 {
+    margin: 0;
+}
+#header h1 img {
+    height: 44px;
+}
+
+/* Nav */
+.nav .gnb {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+.nav .gnb a {
+    display: inline-block;
+    padding: 10px 8px;
+    border-radius: 8px;
+}
+.nav .gnb a:hover {
+    background: #f4f4f4;
+}
+
+/* Footer */
+#footer {
+    margin-top: 60px;
+    padding: 26px 0;
+    border-top: 1px solid #eee;
+}
+#footer .copyright {
+    margin: 0;
+    font-size: 14px;
+    color: #666;
+    text-align: center;
+}

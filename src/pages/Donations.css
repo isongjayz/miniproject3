@@ -1,0 +1,19 @@
+.donations-page {
+    padding: 56px 0 90px;
+}
+
+.donations-boxs {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 28px;
+}
+
+.donations-form {
+    margin-top: 40px;
+}
+
+.donations-form_title {
+    font-size: 40px;
+    font-weight: 800;
+    margin-bottom: 18px;
+}

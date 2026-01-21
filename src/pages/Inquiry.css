@@ -1,0 +1,58 @@
+.inquiry {
+    padding: 80px 0 60px;
+}
+
+.inquiry_title {
+    text-align: center;
+    font-size: 42px;
+    margin: 0 0 50px;
+}
+
+.inquiry_form {
+    width: 520px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.inquiry_form .row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.inquiry_form label {
+    width: 160px;
+    font-size: 14px;
+}
+
+.inquiry_form input,
+.inquiry_form select,
+.inquiry_form textarea {
+    flex: 1;
+    height: 34px;
+    padding: 6px 10px;
+    border: 1px solid #333;
+    border-radius: 4px;
+}
+
+.inquiry_form textarea {
+    height: 90px;
+    resize: vertical;
+    resize: none;
+}
+
+.inquiry_submit {
+    width: 120px;
+    margin: 30px auto 0;
+    padding: 8px 0;
+    border: 1px solid #333;
+    background: #fff;
+    border-radius: 6px;
+}
+
+.inquiry_submit:hover {
+    background: #000;
+    color: #fff;
+}

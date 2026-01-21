@@ -1,0 +1,72 @@
+.home-support {
+    padding: 50px 0;
+    position: relative;
+}
+
+.home-support h2 {
+    margin: 0 0 16px;
+    font-size: 26px;
+    font-weight: 800;
+}
+
+.radio-row {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.radio-row label {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    padding: 8px 10px;
+    border: 1px solid #eee;
+    border-radius: 10px;
+}
+
+.amount-row {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.amount-row button {
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    background: #fff;
+}
+
+.amount-row button:hover {
+    background: #f7f7f7;
+}
+
+.amount-input {
+    height: 44px;
+    width: 160px;
+    padding: 0 12px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+}
+
+.support-actions {
+    margin-top: 14px;
+    position: absolute;
+    top: 95px;
+    left: 600px;
+}
+
+.support-submit {
+    height: 36px;
+    padding: 0 14px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    background: #fff;
+}
+
+.support-submit:hover {
+    background: #000;
+    color: #fff;
+}

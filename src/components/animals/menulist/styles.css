@@ -1,0 +1,22 @@
+.menu {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+.menu li {
+    padding: 8px 30px;
+    font-size: 16px;
+    border: none;
+    background: #333;
+    color: #fff;
+    margin-right: 14px;
+    cursor: pointer;
+    user-select: none;
+    border-radius: 25px;
+}
+li:last-child {
+    margin-right: 0;
+}
+li.on {
+    background: #046241;
+}

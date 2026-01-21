@@ -1,0 +1,140 @@
+.manage-card {
+    border: 1px solid #eee;
+    border-radius: 14px;
+    padding: 16px;
+    background: #fff;
+}
+
+.manage-card_head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.manage-card_head h3 {
+    font-size: 32px;
+    font-weight: 800;
+}
+
+.manage-card_actions {
+    display: flex;
+    gap: 10px;
+}
+
+.manage-card_actions button,
+.manage-card_footer button {
+    height: 30px;
+    padding: 0 12px;
+    border-radius: 10px;
+    border: 1px solid #111;
+    background: #111;
+    color: #fff;
+}
+
+.manage-card_rep {
+    margin: 6px 0 12px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.manage-card_rep select {
+    height: 34px;
+    padding: 0 12px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background: #fff;
+}
+
+.manage-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.manage-list li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px;
+    border: 1px solid #f0f0f0;
+    border-radius: 12px;
+}
+
+.sponsored p {
+    margin: 0;
+}
+.sponsored img {
+    width: 56px;
+    height: 56px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.manage-list strong {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.manage-list span {
+    display: block;
+    color: #666;
+    font-size: 14px;
+}
+
+.manage-list button {
+    height: 30px;
+    padding: 0 12px;
+    border-radius: 10px;
+    border: 1px solid #111;
+    background: #111;
+    color: #fff;
+}
+
+.manage-card_footer {
+    margin-top: 12px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.sponsorAdd,
+.accountAdd {
+    margin-top: 14px;
+}
+
+.sponsorAdd p,
+.accountAdd p {
+    margin-bottom: 10px;
+}
+
+.sponsorAdd label,
+.accountAdd label {
+    display: inline-block;
+    width: 70px;
+}
+
+.sponsorAdd input,
+.accountAdd input {
+    width: 260px;
+    height: 42px;
+    padding: 0 12px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+.sponsorAdd button,
+.accountAdd button {
+    height: 34px;
+    padding: 0 14px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background: #fff;
+}
+
+.sponsorAdd button:hover,
+.accountAdd button:hover {
+    background: #f7f7f7;
+}
