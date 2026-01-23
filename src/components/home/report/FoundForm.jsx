@@ -15,7 +15,7 @@ const FoundForm = () => {
 
     const onSubmit = (e) => {
         e.preventDefault();
-        console.log(obj);
+        alert('유기 동물 신고가 접수되었습니다.');
         setObj({ place: '', date: '', type: '', desc: '' });
     };
 

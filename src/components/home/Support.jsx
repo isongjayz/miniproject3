@@ -76,7 +76,7 @@ const Support = () => {
                     <button
                         type="button"
                         className="support-submit"
-                        onClick={() => console.log({ type, amount })}
+                        onClick={() => alert('후원 신청 되었습니다.')}
                     >
                         후원 신청
                     </button>

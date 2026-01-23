@@ -17,7 +17,7 @@ const LostForm = () => {
 
     const onSubmit = (e) => {
         e.preventDefault();
-        console.log(obj);
+        alert('분실 동물 신고가 접수되었습니다.');
         setObj({
             reporter: '',
             phone: '',

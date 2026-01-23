@@ -1,5 +1,11 @@
 .home-report {
+    display: flex;
     padding: 50px 0;
+}
+
+.home-report .inner {
+    display: flex;
+    flex-direction: column;
 }
 
 .home-report h2 {
@@ -10,7 +16,7 @@
 
 .home-report-box {
     display: flex;
-    gap: 16px;
+    gap: 48px;
 }
 
 .report-box {

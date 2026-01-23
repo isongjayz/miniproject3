@@ -30,7 +30,6 @@
     color: #444;
 }
 
-/* menu */
 .menu {
     display: flex;
     gap: 10px;
@@ -40,11 +39,12 @@
     padding: 10px 14px;
     border: 1px solid #ddd;
     border-radius: 20px;
-    /* background: #fff; */
+    background: #fff;
+    color: #000;
 }
 
 .menu li:hover {
-    /* background: #f7f7f7; */
+    background: #f7f7f7;
 }
 
 .menu li.on {
@@ -53,7 +53,6 @@
     color: #fff;
 }
 
-/* search/sort */
 .form {
     display: flex;
     align-items: center;
@@ -93,7 +92,6 @@
     background: #fff;
 }
 
-/* list */
 .animal-list {
     display: flex;
     flex-wrap: wrap;
